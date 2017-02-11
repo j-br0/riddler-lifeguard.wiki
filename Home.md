@@ -1,1 +1,1 @@
-Here are the graphs I created with the graph script.
+Graph images in Issues
